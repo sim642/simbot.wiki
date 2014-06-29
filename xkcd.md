@@ -1,0 +1,4 @@
+Gives easy lookup of [xkcd](http://xkcd.com/) comics as there is something relevant for every situation, it's just the matter of finding the right one quickly. There are three different ways:
+* `=xkcd` - links the most recent xkcd
+* `=xkcd <num>` - links the xkcd with specific number
+* `=xkcd <search>` - finds the most relevant xkcd to the given search query and links that
