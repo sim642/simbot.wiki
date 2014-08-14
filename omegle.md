@@ -7,6 +7,7 @@ Acts as a bridge between IRC and Omegle, which allows to collaboratively talk to
 * `simbot, <text>` - sends text to stranger in a channel
 * `<text>` - sends text to stranger in PM
 * `=reomegle <params>` - ends Omegle session with current stranger and starts a new one, optionally allows to change preferences using parameters (described in the section below)
+* `=recaptcha <text>` - solve a given reCaptcha to continue using Omegle
 
 Setting commands:
 * `=autoomegle` - toggles automatic next stranger picking after one has disconnected
