@@ -2,3 +2,4 @@ Gives easy lookup of [xkcd](http://xkcd.com/) comics as there is something relev
 * `=xkcd` - links the most recent xkcd
 * `=xkcd <num>` - links the xkcd with specific number
 * `=xkcd <search>` - finds the most relevant xkcd to the given search query and links that
+* `=xkcd <search> <index>` - in the case of multiple xkcds being relevant to the search, returns the one specified by the index
