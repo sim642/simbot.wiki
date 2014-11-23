@@ -5,3 +5,4 @@ Stalker plugin is the most unique part of simbot. Every user simbot sees is trac
 * `=seen <nick>` - shows the last seen time of an user through its relational abilities
 * `=ustalk <nick>` - sends the querier a more detailed stalk result list including full hostmasks and respective last seen times
 * `=istalk <nick>` *(experimental)* - returns the [[infobot info|info]] of related nicks
+* `=is <nick1> <nick2>` - checks whether the two nicknames are related or not
