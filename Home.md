@@ -18,6 +18,7 @@ simbot has the following front-end plugins:
 * [[geoip]]
 * [[weather]]
 * [[fortune]]
+* [[rant]]
 * [[cdecl]]
 * [[cats]]
 * [[greet]]
