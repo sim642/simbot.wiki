@@ -17,6 +17,7 @@ simbot has the following front-end plugins:
 * [[youtube]]
 * [[geoip]]
 * [[weather]]
+* [[whatpulse]]
 * [[fortune]]
 * [[rant]]
 * [[cdecl]]
