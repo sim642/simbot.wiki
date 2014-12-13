@@ -1,8 +1,8 @@
-**simbot** is a plugin based IRC bot coded in node.js.
+**simbot** is a plugin based IRC bot coded in node.js. The default command character is `=`.
 
-Awfulnet
-========
-It was created to run on [Awfulnet](http://awfulnet.org/), for which it is hosted by sim642 on a home computer, thus there are no guarantees to uptime for simbot there. Now simbot is being run in multiple instances also on [Subluminal](http://www.subluminal.net/) and [Rizon](http://www.rizon.net/). The default command character is `=`.
+Background
+==========
+It was created to run on [Awfulnet](http://awfulnet.org/). Now simbot is being run in multiple instances on [Subluminal](http://www.subluminal.net/) and [Rizon](http://www.rizon.net/). It is hosted by sim642 on a home computer, thus there are no guarantees to uptime for simbot.
 
 Plugins
 =======
@@ -18,6 +18,7 @@ simbot has the following front-end plugins:
 * [[geoip]]
 * [[weather]]
 * [[whatpulse]]
+* [[imgur]]
 * [[fortune]]
 * [[rant]]
 * [[cdecl]]
