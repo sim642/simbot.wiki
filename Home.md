@@ -24,6 +24,7 @@ simbot has the following front-end plugins:
 * [[rant]]
 * [[cdecl]]
 * [[cats]]
+* [[barcode]]
 * [[greet]]
 
 There are also back-end plugins, which other plugins can use to make their work easier:
