@@ -26,6 +26,7 @@ simbot has the following front-end plugins:
 * [[cats]]
 * [[barcode]]
 * [[greet]]
+* [[sierpinski]]
 
 There are also back-end plugins, which other plugins can use to make their work easier:
 * [[cmd]]
