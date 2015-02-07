@@ -31,6 +31,7 @@ simbot has the following front-end plugins:
 
 There are also back-end plugins, which other plugins can use to make their work easier:
 * [[cmd]]
+* [[bits]]
 * [[auth]]
 * [[plugins]]
 * [[nickserv]]
