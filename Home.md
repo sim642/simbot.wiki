@@ -6,36 +6,52 @@ It was created to run on [Awfulnet](http://awfulnet.org/). Now simbot is being r
 
 Plugins
 =======
-simbot has the following front-end plugins:
+### Front-end
+
+#### IRC
 * [[stalker]]
-* [[units]]
-* [[omegle]]
-* [[vote]]
-* [[sed]]
 * [[highlight]]
+* [[sed]]
 * [[topiclog]]
-* [[xkcd]]
-* [[youtube]]
-* [[geoip]]
-* [[weather]]
+* [[vote]]
+
+#### Service
+* [[omegle]]
 * [[whatpulse]]
+* [[xkcd]]
 * [[github]]
 * [[pushbullet]]
+* [[youtube]]
 * [[imgur]]
+
+#### Utility
+* [[units]]
+* [[geoip]]
+* [[weather]]
+* [[cdecl]]
+
+#### Fun
 * [[fortune]]
 * [[rant]]
-* [[cdecl]]
-* [[cats]]
-* [[barcode]]
+
+#### simbot
 * [[greet]]
-* [[sierpinski]]
 * [[status]]
 
-There are also back-end plugins, which other plugins can use to make their work easier:
+#### Useless
+* [[barcode]]
+* [[sierpinski]]
+* [[cats]]
+
+### Back-end
+
+#### Core
 * [[cmd]]
-* [[bits]]
 * [[auth]]
 * [[plugins]]
+* [[bits]]
+
+#### Service
 * [[nickserv]]
 * [[info]]
 * [[bitly]]
