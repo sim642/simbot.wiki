@@ -11,6 +11,7 @@ simbot has the following front-end plugins:
 * [[units]]
 * [[omegle]]
 * [[vote]]
+* [[sed]]
 * [[highlight]]
 * [[topiclog]]
 * [[xkcd]]
