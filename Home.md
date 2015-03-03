@@ -12,6 +12,7 @@ Plugins
 * [[stalker]]
 * [[highlight]]
 * [[sed]]
+* [[history]]
 * [[topiclog]]
 * [[vote]]
 
@@ -23,24 +24,29 @@ Plugins
 * [[pushbullet]]
 * [[youtube]]
 * [[imgur]]
+* [[oeis]]
 
 #### Utility
 * [[units]]
 * [[geoip]]
 * [[weather]]
 * [[cdecl]]
+* [[choose]]
 
 #### Fun
 * [[fortune]]
+* [[classnamer]]
 * [[rant]]
 
 #### simbot
 * [[greet]]
+* [[help]]
 * [[status]]
 
 #### Useless
 * [[barcode]]
 * [[sierpinski]]
+* [[spacepeople]]
 * [[cats]]
 
 ### Back-end
@@ -50,6 +56,11 @@ Plugins
 * [[auth]]
 * [[plugins]]
 * [[bits]]
+
+#### IRC
+* [[channels]]
+* [[pipe]]
+* [[history]]
 
 #### Service
 * [[nickserv]]
