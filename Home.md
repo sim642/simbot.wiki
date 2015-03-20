@@ -23,6 +23,7 @@ Plugins
 * [[github]]
 * [[pushbullet]]
 * [[youtube]]
+* [[reddit]]
 * [[imgur]]
 * [[oeis]]
 
