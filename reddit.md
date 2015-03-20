@@ -1,0 +1,1 @@
+Provides recent reddit information about links posted in the channel (works only in channels which it has been enabled for to avoid unwanted spam and conflict with other bots providing the same functionality and spam) or directly in PM to the bot. Returns reddit post information for both actual links and reddit comment page links.
