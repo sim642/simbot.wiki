@@ -57,6 +57,7 @@ Plugins
 * [[auth]]
 * [[plugins]]
 * [[bits]]
+* [[date]]
 
 #### IRC
 * [[channels]]
