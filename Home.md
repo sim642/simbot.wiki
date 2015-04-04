@@ -49,6 +49,7 @@ Plugins
 * [[sierpinski]]
 * [[spacepeople]]
 * [[cats]]
+* [[age]]
 
 ### Back-end
 
