@@ -36,6 +36,7 @@ Plugins
 
 #### Fun
 * [[fortune]]
+* [[compliment]]
 * [[classnamer]]
 * [[rant]]
 
