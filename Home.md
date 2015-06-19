@@ -26,6 +26,7 @@ Plugins
 * [[reddit]]
 * [[imgur]]
 * [[oeis]]
+* [[openttd]]
 
 #### Utility
 * [[units]]
@@ -38,6 +39,7 @@ Plugins
 * [[fortune]]
 * [[compliment]]
 * [[classnamer]]
+* [[commitment]]
 * [[rant]]
 
 #### simbot
