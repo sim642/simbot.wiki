@@ -2,7 +2,7 @@
 
 Background
 ==========
-It was created to run on [Awfulnet](http://awfulnet.org/). Now simbot is being run in multiple instances on [Subluminal](http://www.subluminal.net/) and [Rizon](http://www.rizon.net/). It is hosted by sim642 on a home computer, thus there are no guarantees to uptime for simbot.
+It was created to run on [Awfulnet](http://awfulnet.org/). Now simbot is being run on [Subluminal](http://www.subluminal.net/). It is hosted by sim642 on a home computer, thus there are no guarantees to uptime for simbot.
 
 Plugins
 =======
