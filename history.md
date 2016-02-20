@@ -5,6 +5,11 @@ Allows accessing ZNC logs for simbot. This plugin is used as back end for other 
 * `=historycount <params>` - replies with number of channel history lines matching given parameters
 
 ### Parameters
-* `number` - number of lines returned (defaults to 15, limited to 50)
-* `#channel` - channel which's history to return (defaults to current channel)
-* `/regex/` - filters lines by given regex (defaults to all lines)
+* `<channel>` - `channel` which's history to return (defaults to current channel)
+* `<nick>` - filter only `nick`'s lines (defaults to not filtering)
+* `/<re>/<reopt>` - filter lines by given `re` using options `reopt` (defaults to not filtering)
+* `<n>` - return <n> lines or matches (when filtering)
+* `-<n>` - return <n> lines as context before match (when filtering)
+* `+<n>` - return <n> lines as context after match (when filtering)
+* `strip` - strip IRC color codes
+* `gist` - create a [[gist]] paste instead of sending history over IRC
