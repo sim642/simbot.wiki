@@ -8,6 +8,11 @@ Plugins
 =======
 ### Front-end
 
+#### Core
+* [[help]]
+* [[status]]
+* [[repl]]
+
 #### IRC
 * [[stalker]]
 * [[highlight]]
@@ -15,6 +20,7 @@ Plugins
 * [[history]]
 * [[topiclog]]
 * [[vote]]
+* [[dcc]]
 
 #### Service
 * [[omegle]]
@@ -27,6 +33,7 @@ Plugins
 * [[imgur]]
 * [[oeis]]
 * [[openttd]]
+* [[wiki]]
 
 #### Utility
 * [[units]]
@@ -34,6 +41,7 @@ Plugins
 * [[weather]]
 * [[cdecl]]
 * [[choose]]
+* [[age]]
 
 #### Fun
 * [[fortune]]
@@ -42,34 +50,43 @@ Plugins
 * [[commitment]]
 * [[rant]]
 
-#### simbot
-* [[greet]]
-* [[help]]
-* [[status]]
-
 #### Useless
+* [[greet]]
 * [[barcode]]
 * [[sierpinski]]
 * [[spacepeople]]
 * [[cats]]
-* [[age]]
+* [[number]]
 
 ### Back-end
 
 #### Core
 * [[cmd]]
 * [[auth]]
+* [[log]]
 * [[plugins]]
+
+#### Utility
 * [[bits]]
 * [[date]]
+* [[editdist]]
+* [[etag]]
+* [[util]]
 
 #### IRC
 * [[channels]]
 * [[pipe]]
 * [[history]]
+* [[znc]]
+* [[dcc]]
+* [[ignore]]
+* [[watch]]
 
 #### Service
 * [[nickserv]]
 * [[info]]
 * [[bitly]]
 * [[pushbullet]]
+* [[web]]
+* [[gist]]
+* [[gitio]]
