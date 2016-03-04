@@ -2,6 +2,7 @@ Allows accessing ZNC logs for simbot. This plugin is used as back end for other 
 
 ### Commands
 * `=history <params>` - replies with channel history lines matching given parameters
+* `=gistory <params>` - calls `=history` with given parameters with `gist` included
 * `=historycount <params>` - replies with number of channel history lines matching given parameters
 
 ### Parameters
